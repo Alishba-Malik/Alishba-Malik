@@ -18,7 +18,7 @@
 
 I started with CTFs, binary exploitation, cryptography, and web security before finding my way into blockchain security. These days, I spend most of my time breaking smart contracts, understanding protocol internals, exploring virtual machines, and figuring out how mathematical proofs can provide stronger security guarantees than testing alone. My current interests lie at the intersection of blockchain security, formal methods, cryptography, and low-level systems.
 
-**Current rabbit hole:** Can we mathematically prove that the systems we build behave exactly as intended?
+**Current rabbit hole:**_ Can we mathematically prove that the systems we build behave exactly as intended?_
 
 **P.S.** Curious about the stories behind the code? [I occasionally write them down here.](https://alishba-malik.vercel.app/)
 
@@ -62,9 +62,7 @@ I started with CTFs, binary exploitation, cryptography, and web security before 
   <img src="https://img.shields.io/badge/Halmos-6A5ACD?style=for-the-badge" />
 </div>
 
-### Formal Methods & Verification
-
-**Currently exploring:**
+### Formal Methods & Verification **(Currently exploring)**
 
 <div align="left">
   <img src="https://img.shields.io/badge/Lean_4-1C1C1C?style=for-the-badge" />
